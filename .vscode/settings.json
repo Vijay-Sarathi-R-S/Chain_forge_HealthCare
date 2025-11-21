@@ -1,0 +1,7 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+  "python.analysis.extraPaths": ["${workspaceFolder}/healthcare-genai"],
+  "terminal.integrated.env.windows": { "PYTHONPATH": "${workspaceFolder}/healthcare-genai" },
+  "python.testing.pytestEnabled": true,
+  "python.testing.cwd": "${workspaceFolder}/healthcare-genai"
+}
